@@ -1,0 +1,14 @@
+[project]
+name = "gmail-calendar"
+version = "0.1.0"
+description = "A stdio MCP server for Gmail and Google Calendar"
+requires-python = ">=3.11"
+dependencies = [
+    "google-auth>=2.38,<3",
+    "mcp>=1.12,<2",
+    "requests>=2.32.4,<3",
+    "tzdata",
+]
+
+[tool.uv]
+package = false
